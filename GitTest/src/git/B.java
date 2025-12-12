@@ -37,4 +37,7 @@ public class B {
 		else
 			return false;
 	}
+	static void sayHello() {
+		System.out.println("Hello");
+	}
 }
