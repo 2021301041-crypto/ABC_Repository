@@ -15,6 +15,8 @@ public class C {
 			else
 				high = middle - 1; // 8
 		}
-		return -1; // 9
+		return 0; // 9
 	} // 10
+	
+	
 }
