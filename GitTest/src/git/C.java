@@ -3,7 +3,7 @@ package git;
 public class C {
 	static int binarySearch(int list[], int key) {
 		int low, high, middle; // 1
-		low = 0;
+		low = 1;
 		high = list.length - 1;
 
 		while (low <= high) { // 2
